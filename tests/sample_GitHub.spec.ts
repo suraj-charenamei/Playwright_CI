@@ -12,4 +12,10 @@ test("learn CSS selectors", async ({ page }) => {
   //title of home page
   let pageTile = await page.title();
   console.log(pageTile); //My Home | opentaps CRM
+
+  //url of home page
+  let pageURL = page.url();
+  console.log(pageURL);
 });
+
+
